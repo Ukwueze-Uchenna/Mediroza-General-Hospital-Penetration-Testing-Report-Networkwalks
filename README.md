@@ -46,7 +46,7 @@ Week 4 Project | CYBERSECURITY |  NETWORKWALKS
 ---
 
 ##  Project overview
-This is a detailed penetration testing report of Medizora Hosptital web infrastructure covering four (4) distinct phases:
+This is a detailed penetration testing report of Mediroza Hospital web infrastructure covering four (4) distinct phases:
 
 **Phase 1️⃣:** Involves attacking the website and finding three (3) confidential PDF lab reports of patients.
 
@@ -197,7 +197,7 @@ Report is attached below
 |---|---|
 | 1️⃣ **Program Name** | Cybersecurity Program at Networkwalks                             |
 | 2️⃣ **Week**         | 04                                                                |
-| 3️⃣ **Project:**     | MEDIZORA GENERAL HOSPITAL - Penetration Testing Report            |
+| 3️⃣ **Project:**     | MEDIROZA GENERAL HOSPITAL - Penetration Testing Report            |
 | 4️⃣ **Repository:**  | GitHub                                                            |
 
 ---
