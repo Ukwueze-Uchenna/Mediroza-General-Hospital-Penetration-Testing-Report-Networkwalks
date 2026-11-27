@@ -46,15 +46,15 @@ Week 4 Project | CYBERSECURITY |  NETWORKWALKS
 ---
 
 ##  Project overview
-This is a detailed penetration testing report of Medizora Hosptital web infrastructure covering four (4) phases/milestones:
+This is a detailed penetration testing report of Medizora Hosptital web infrastructure covering four (4) distinct phases:
 
-**Milestone 1 (M1️⃣):** Involves attacking the website and finding three (3) confidential PDF lab reports of patients.
+**Phase 1️⃣:** Involves attacking the website and finding three (3) confidential PDF lab reports of patients.
 
-**Milestone 2 (M2️⃣):** Involves Cracking the encryption on all three (3) retrieved files from the Hospitals website.
+**Phase 2️⃣:** Involves Cracking the encryption on all three (3) retrieved files from the Hospitals website.
 
-**Milestone 3 (M3️⃣):** Involves Finding critical data exposure on the client server.
+**Phase 3️⃣:** Involves Finding critical data exposure on the client server.
 
-**Milestone 4 (M4️⃣):** A detailed Penetration Testing Report was written.
+**Phase 4️⃣:** A detailed Penetration Testing Report was written.
 
 # 🎯 1. Liability Disclaimer
 
@@ -79,7 +79,7 @@ The activities documented in this report were conducted strictly on systems and 
 
 # 🔎 3. Findings
 
-## 3.1 Milestone 1 (M1) — Accessing The Hospital Site
+## 3.1 Phase 1 — Accessing The Hospital Site
 ---
 ### I. Username enumeration
 
@@ -122,7 +122,7 @@ These includes:
 
 ---
 
-## 3.2 Milestone 2 (M2) — Cracking the pdf Encrypted patient files
+## 3.2 Phase 2 — Cracking the pdf Encrypted patient files
 
 ---
 
