@@ -183,6 +183,40 @@ A wordlist called ```JTR``` containing more passwords was downloaded and uploade
 
 ## 3.2 Phase 4 — Finding critical data exposure on the client server.
 
+Report is attached below
+
+---
+---
+
+
+## 📌 Project Information
+
+| **Project Details** | **Information** |
+|---|---|
+| 1️⃣ **Program Name** | Cybersecurity Program at Networkwalks                             |
+| 2️⃣ **Week**         | 04                                                                |
+| 3️⃣ **Project:**     | MEDIZORA GENERAL HOSPITAL - Penetration Testing Report            |
+| 4️⃣ **Repository:**  | GitHub                                                            |
+
+---
+
+<div align="center">
+  
+# 👤 Author
+
+</div>
+
+<div align="center">
+  
+**Ukwueze Uchenna Collins**
+
+**Cybersecurity Intern | Networkwalks | Batch B084**
+
+LinkedIn: www.linkedin.com/in/uchenna-u-6b4377367
+
+</div>
+
+---
 
 
 
