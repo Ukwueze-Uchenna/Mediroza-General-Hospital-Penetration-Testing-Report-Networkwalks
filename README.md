@@ -120,6 +120,8 @@ These includes:
 
 <img width="1920" height="1080" alt="Milestone1-2-curl" src="https://github.com/user-attachments/assets/29b847fc-f5e4-4da9-8edb-70aca4b38390" />
 
+<img width="1920" height="1080" alt="medizora sql" src="https://github.com/user-attachments/assets/45d1470a-12f1-4152-a1ea-2e4b00f4c23d" />
+
 ---
 
 ## 3.2 Phase 2 — Cracking the pdf Encrypted patient files
@@ -175,11 +177,7 @@ A wordlist called ```JTR``` containing more passwords was downloaded and uploade
 
 - ```Exiftool``` for reading hidden metadata from PDF files 
 
-- ```Wget``` for downloading files from the web server 
-
 <img width="1920" height="1080" alt="report3" src="https://github.com/user-attachments/assets/53be9451-6de4-49db-b7ba-bede09a92a3b" />
-
-<img width="1920" height="1080" alt="medizora sql" src="https://github.com/user-attachments/assets/5cda043b-4d04-4b5d-8252-3257ddb64ebb" />
 
 ---
 
