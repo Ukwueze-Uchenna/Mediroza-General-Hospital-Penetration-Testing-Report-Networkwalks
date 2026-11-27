@@ -90,6 +90,8 @@ Enumeration was performed to know if there is a pre-existing username and passwo
 
 <img width="1920" height="1080" alt="Milestone1-3-homepage" src="https://github.com/user-attachments/assets/ac5029fe-9193-4a7b-9316-df021723f727" />
 
+- After authentication bypass, three patient Pathology Reports were available to be downloaded (all password protected).
+
 <img width="1920" height="1080" alt="milestone1-4-my lab report" src="https://github.com/user-attachments/assets/18e51550-ded9-49a0-b889-e027af210e94" />
 
 <img width="1920" height="1080" alt="milestone1-5-patients report 1 2 3" src="https://github.com/user-attachments/assets/b167a4ba-d747-4762-b6d8-606ee339b7c0" />
@@ -106,7 +108,13 @@ without even loading the full page.
 
 <img width="1920" height="1025" alt="Screenshot3 2026-11-27 212127" src="https://github.com/user-attachments/assets/5df4c70e-ac3b-46ea-afb5-17b05ee59977" />
 
-**Further reconnaissance identified ```/old``` in ```robots.txt``` using ```curl https://medirozahospital.com/robots.txt```. This reveals those areas of the site that the hospital do not want the public eye or an attacker to see**
+**Further reconnaissance identified ```/old``` in ```robots.txt``` using ```curl https://medirozahospital.com/robots.txt```. This reveals those areas of the site that the hospital do not want the public eye or an attacker to see. That is, paths that were not visible through normal navigation on the website.**
+
+These includes:
+
+```/patient/```
+```/staff/```
+```/old/```
 
 <img width="1920" height="1080" alt="Milestone1-2-curl" src="https://github.com/user-attachments/assets/29b847fc-f5e4-4da9-8edb-70aca4b38390" />
 
