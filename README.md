@@ -112,9 +112,11 @@ without even loading the full page.
 
 These includes:
 
-```/patient/```
-```/staff/```
-```/old/```
+- ```/patient/```
+  
+- ```/staff/```
+  
+- ```/old/```
 
 <img width="1920" height="1080" alt="Milestone1-2-curl" src="https://github.com/user-attachments/assets/29b847fc-f5e4-4da9-8edb-70aca4b38390" />
 
