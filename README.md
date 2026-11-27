@@ -96,11 +96,11 @@ Reconnaissance was performed against the https://medirozahospital.com domain usi
 HTTP headers leak the web server, caching stack and hidden endpoints. Attackers read headers to fingerprint the stack and find entry points 
 without even loading the full page.
 
-<img width="1920" height="1020" alt="Screenshot1 2026-11-27 210457" src="https://github.com/user-attachments/assets/e4104cba-24b4-42ac-ad9b-b21def5bacb4" />
+- HOW ATTACKERS USE THIS:
 
-<img width="1920" height="1022" alt="Screenshot2 2026-11-27 210625" src="https://github.com/user-attachments/assets/e87024e7-4ed1-4e4b-b727-8d05fb6a5805" />
+<img width="1920" height="1025" alt="Screenshot3 2026-11-27 212127" src="https://github.com/user-attachments/assets/5df4c70e-ac3b-46ea-afb5-17b05ee59977" />
 
-**Further reconnaissance identified ```/old``` in ```robots.txt``` using ```curl https://medirozahospital.com/robots.txt```
+**Further reconnaissance identified ```/old``` in ```robots.txt``` using ```curl https://medirozahospital.com/robots.txt```. This reveals those areas of the site that the hospital do not want the public eye or an attacker to see
 
 <img width="1920" height="1080" alt="Milestone1-2-curl" src="https://github.com/user-attachments/assets/29b847fc-f5e4-4da9-8edb-70aca4b38390" />
 
