@@ -75,8 +75,16 @@ The activities documented in this report were conducted strictly on systems and 
 | ChatGPT | Converting raw SQL data into readable tables during analysis |
 
 ---
+---
 
 # 🔎 3. Findings
+
+## Milestone 1 (M1) — Initial Access
+---
+###  Username enumeration
+
+Enumeration was performed to know if there is a pre-existing username and password on the patients login page.
+
 
 
 
