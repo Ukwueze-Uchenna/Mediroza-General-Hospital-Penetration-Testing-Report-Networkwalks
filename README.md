@@ -30,7 +30,7 @@ Week 4 Project | CYBERSECURITY |  NETWORKWALKS
 </div> 
 <p align="left">
   
-| **Field** | **Detail** |
+| **Field** | **Details** |
 |---|---|
 | **Pentester** | **Ukwueze Uchenna Collins** |
 | **Program/Batch** | Networkwalks-B084 |
@@ -39,8 +39,19 @@ Week 4 Project | CYBERSECURITY |  NETWORKWALKS
 | **Client Name** | Mediroza General Hospital |
 | **Scope** | Full black-box penetration test. Identify vulnerabilities, exploit them to demonstrate real impact, and document all findings in a professional report |
 | **Rules** | Testing limited to the target domain (https://medizorahospital.com) only. No social engineering. No denial of service. No testing outside agreed scope.|
-|**Authorization** | Written authorization was provided by the client to conduct security testing on their web infrastructure.
+|**Authorization** | Written authorization was provided by the client to conduct security testing on their web infrastructure. |
+
+> ⚠️ **NOTE: This project is conducted in a controlled environment for educational purposes only. These techniques must never be applied to any system without explicit written permission from the owner.**
 
 ---
+
+##  Project overview
+This is a detailed penetration testing report of Medizora Hosptital web infrastructure covering four (4) phases/milestones:
+
+Milestone 1 (M1️⃣): Involves attacking the website and finding three (3) confidential PDF lab reports of patients.
+Milestone 2 (M2️⃣): Involves Cracking the encryption on all three (3) retrieved files from the Hospitals website.
+Milestone 3 (M3️⃣): Involves Finding critical data exposure on the client server.
+Milestone 4 (M4️⃣): A detailed Penetration Testing Report was written.
+
 
 
