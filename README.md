@@ -138,6 +138,8 @@ To access the patients reports in the three folders downloaded, I used the Netwo
 
 <img width="1920" height="1080" alt="milestone2-pdf report 1-patients records" src="https://github.com/user-attachments/assets/ef799c86-99c2-4885-a3a1-744fd491796d" />
 
+---
+
 - **Results for Patients Pathology Report 2 as seen below**
 
 <img width="1915" height="1080" alt="milestone2-pdf report 2 hash" src="https://github.com/user-attachments/assets/f154bc7b-0878-4792-b2bd-1738e0e33bfa" />
@@ -146,6 +148,7 @@ To access the patients reports in the three folders downloaded, I used the Netwo
 
 <img width="1920" height="1080" alt="milestone2-pdf 2-patients records" src="https://github.com/user-attachments/assets/d756ab58-016d-45ef-b2ef-bb61002397dd" />
 
+---
 
 - **Results for Patients Pathology Report 3 as seen below**
 
@@ -162,6 +165,9 @@ A wordlist called ```JTR``` containing more passwords was downloaded and uploade
 <img width="1920" height="1080" alt="password cracked" src="https://github.com/user-attachments/assets/281a3061-55ea-4a03-957f-2fb81dd2699c" />
 
 <img width="1920" height="1080" alt="pdf report3" src="https://github.com/user-attachments/assets/da6e1023-ca87-4818-b858-a5a8fb8a9688" />
+
+---
+---
 
 
 
