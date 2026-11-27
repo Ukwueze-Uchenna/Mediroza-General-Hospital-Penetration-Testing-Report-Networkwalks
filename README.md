@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏥 MEDIZORA GENERAL HOSPITAL (CAPSTONE PROJECT)
+# 🏥 MEDIROZA GENERAL HOSPITAL (CAPSTONE PROJECT)
 
 **PENETRATION TESTING REPORT**
 </div>
@@ -38,7 +38,7 @@ Week 4 Project | CYBERSECURITY |  NETWORKWALKS
 | **Project Type** | Black-box Pentest |
 | **Client Name** | Mediroza General Hospital |
 | **Scope** | Full black-box penetration test. Identify vulnerabilities, exploit them to demonstrate real impact, and document all findings in a professional report |
-| **Rules** | Testing limited to the target domain (https://medizorahospital.com) only. No social engineering. No denial of service. No testing outside agreed scope.|
+| **Rules** | Testing limited to the target domain (https://medirozahospital.com) only. No social engineering. No denial of service. No testing outside agreed scope.|
 |**Authorization** | Written authorization was provided by the client to conduct security testing on their web infrastructure. |
 
 > ⚠️ **NOTE: This project is conducted in a controlled environment for educational purposes only. These techniques must never be applied to any system without explicit written permission from the owner.**
