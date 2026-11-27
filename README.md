@@ -79,7 +79,7 @@ The activities documented in this report were conducted strictly on systems and 
 
 # 🔎 3. Findings
 
-## Milestone 1 (M1) — Initial Access
+## 3.1 Milestone 1 (M1) — Accessing The Hospital Site
 ---
 ### I. Username enumeration
 
@@ -121,6 +121,53 @@ These includes:
 <img width="1920" height="1080" alt="Milestone1-2-curl" src="https://github.com/user-attachments/assets/29b847fc-f5e4-4da9-8edb-70aca4b38390" />
 
 ---
+
+## 3.2 Milestone 2 (M2) — Cracking the pdf Encrypted patient files
+
+---
+
+### I. Networkwalks hash calculator and password cracker:
+
+To access the patients reports in the three folders downloaded, I used the Networkwalks password cracker and hash calculator provided by my instructor
+
+- **Results for Patients Pathology Report 1 as seen below**
+  
+<img width="1920" height="1080" alt="milestone2-pdf report 1 hash1" src="https://github.com/user-attachments/assets/2ca6a419-603f-4012-9fca-8455c42e6c5c" />
+
+<img width="1920" height="1077" alt="milestone2-pdf report1-cracked" src="https://github.com/user-attachments/assets/4f653a30-fb9b-41ff-a9f9-21faf50cc5fa" />
+
+<img width="1920" height="1080" alt="milestone2-pdf report 1-patients records" src="https://github.com/user-attachments/assets/ef799c86-99c2-4885-a3a1-744fd491796d" />
+
+- **Results for Patients Pathology Report 2 as seen below**
+
+<img width="1915" height="1080" alt="milestone2-pdf report 2 hash" src="https://github.com/user-attachments/assets/f154bc7b-0878-4792-b2bd-1738e0e33bfa" />
+
+<img width="1920" height="1080" alt="milestone2-pdf report 2-cracked" src="https://github.com/user-attachments/assets/1d3aa9fa-574d-48c9-a1d0-e0a980cfc19e" />
+
+<img width="1920" height="1080" alt="milestone2-pdf 2-patients records" src="https://github.com/user-attachments/assets/d756ab58-016d-45ef-b2ef-bb61002397dd" />
+
+
+- **Results for Patients Pathology Report 3 as seen below**
+
+<img width="1920" height="1080" alt="milestone 2-pdf report 2 hash" src="https://github.com/user-attachments/assets/10732e79-8bb5-4974-96d2-4e13116ebd5b" />
+
+Access to file was denied as further wordlist was needed
+
+<img width="1920" height="1080" alt="milestone 2-pdf report 2 hash error" src="https://github.com/user-attachments/assets/92e7dc40-a02e-4bc2-9f6c-a615aa78406e" />
+
+A wordlist called ```JTR``` containing more passwords was downloaded and uploaded to the Networkwalks password cracker
+
+<img width="1920" height="1080" alt="milestone 2-pdf report-jtr txt" src="https://github.com/user-attachments/assets/113bda81-0ea9-41ac-b53c-dbff1ae10b92" />
+
+<img width="1920" height="1080" alt="password cracked" src="https://github.com/user-attachments/assets/281a3061-55ea-4a03-957f-2fb81dd2699c" />
+
+<img width="1920" height="1080" alt="pdf report3" src="https://github.com/user-attachments/assets/da6e1023-ca87-4818-b858-a5a8fb8a9688" />
+
+
+
+
+
+
 
 
 
