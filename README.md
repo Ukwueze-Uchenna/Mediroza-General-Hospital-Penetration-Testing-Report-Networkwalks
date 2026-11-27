@@ -185,6 +185,8 @@ A wordlist called ```JTR``` containing more passwords was downloaded and uploade
 
 Report is attached below
 
+[Uploading MEDIZORA GENERAL HOSPITAL.pdf…]()
+
 ---
 ---
 
