@@ -169,10 +169,17 @@ A wordlist called ```JTR``` containing more passwords was downloaded and uploade
 ---
 ---
 
+## 3.2 Phase 3 — Finding critical data exposure on the client server.
 
+<img width="1920" height="1080" alt="report3" src="https://github.com/user-attachments/assets/53be9451-6de4-49db-b7ba-bede09a92a3b" />
 
+<img width="1920" height="1080" alt="medizora sql" src="https://github.com/user-attachments/assets/5cda043b-4d04-4b5d-8252-3257ddb64ebb" />
 
+<img width="1920" height="1080" alt="medizoradb1" src="https://github.com/user-attachments/assets/6df0bb30-0978-4d90-9e85-b12c2f23b8f9" />
 
+<img width="1920" height="1080" alt="medizoradb2" src="https://github.com/user-attachments/assets/82cc2837-ade4-4415-8974-fc7100ebd396" />
+
+<img width="1920" height="1080" alt="medizoradb3" src="https://github.com/user-attachments/assets/f271c353-e335-4f09-86cb-255ec4966212" />
 
 
 
