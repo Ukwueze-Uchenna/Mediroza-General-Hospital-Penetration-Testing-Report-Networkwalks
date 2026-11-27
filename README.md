@@ -81,15 +81,21 @@ The activities documented in this report were conducted strictly on systems and 
 
 ## Milestone 1 (M1) — Initial Access
 ---
-###  Username enumeration
+### I. Username enumeration
 
-Enumeration was performed to know if there is a pre-existing username and password on the patients login page. The patient login page returned different error messages for an unknown username and an incorrect password. Several passwords were inputted initially, along the line, ```admin``` was also inputted and it generated a different error message from the previously inputted usernames signifying that admin already existed. 
+Enumeration was performed to know if there is a pre-existing username and password on the patients login page. The patient login page returned different error messages for an unknown username and an incorrect password. Several passwords were inputted initially, along the line, ```admin``` was also inputted and it generated a different error message from the previously inputted usernames signifying that admin already existed.
+
+- SQL injection login bypass:
+  The ```warning sign``` below confirms that the username and password field is vulnerable and can be bypassed.
 
 <img width="1920" height="1080" alt="Milestone1-3-homepage" src="https://github.com/user-attachments/assets/ac5029fe-9193-4a7b-9316-df021723f727" />
 
 <img width="1920" height="1080" alt="milestone1-4-my lab report" src="https://github.com/user-attachments/assets/18e51550-ded9-49a0-b889-e027af210e94" />
 
-### Reconnaissance 
+<img width="1920" height="1080" alt="milestone1-5-patients report 1 2 3" src="https://github.com/user-attachments/assets/b167a4ba-d747-4762-b6d8-606ee339b7c0" />
+
+
+### II. Reconnaissance 
 
 Reconnaissance was performed against the https://medirozahospital.com domain using a Kali Linux tool: ```curl https://medirozahospital.com```.
 
@@ -100,7 +106,7 @@ without even loading the full page.
 
 <img width="1920" height="1025" alt="Screenshot3 2026-11-27 212127" src="https://github.com/user-attachments/assets/5df4c70e-ac3b-46ea-afb5-17b05ee59977" />
 
-**Further reconnaissance identified ```/old``` in ```robots.txt``` using ```curl https://medirozahospital.com/robots.txt```. This reveals those areas of the site that the hospital do not want the public eye or an attacker to see
+**Further reconnaissance identified ```/old``` in ```robots.txt``` using ```curl https://medirozahospital.com/robots.txt```. This reveals those areas of the site that the hospital do not want the public eye or an attacker to see**
 
 <img width="1920" height="1080" alt="Milestone1-2-curl" src="https://github.com/user-attachments/assets/29b847fc-f5e4-4da9-8edb-70aca4b38390" />
 
