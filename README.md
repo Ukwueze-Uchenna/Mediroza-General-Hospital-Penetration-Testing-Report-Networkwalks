@@ -62,18 +62,21 @@ The activities documented in this report were conducted strictly on systems and 
 
 ---
 
+# ⚒️ 2. Tools Used and Purpose
+
 | Tools Used | Purpose |
 | --- | --- |
 | cURL | Sending HTTP requests and reviewing web-server responses |
-| Browser Developer Tools | Inspecting page source and login-form behavior |
 | Networkwalks Hash Calculator | Extracting PDF password hashes |
 | Networkwalks Password Cracker | Testing PDF password hashes against wordlists |
-| QPDF | Decrypting password-protected PDFs after password recovery |
-| ExifTool | Reading hidden metadata from PDFs |
+| QPDF | Decrypting password-protected PDFs after password recovery in Kali |
+| ExifTool | Reading hidden metadata from PDFs in Kali |
 | Wget | Downloading files from the web server in the controlled test |
 | ChatGPT | Converting raw SQL data into readable tables during analysis |
 
 ---
+
+# 🔎 3. Findings
 
 
 
