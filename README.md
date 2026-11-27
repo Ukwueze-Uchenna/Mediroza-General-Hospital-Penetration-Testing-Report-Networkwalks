@@ -38,7 +38,9 @@ Week 4 Project | CYBERSECURITY |  NETWORKWALKS
 | **Project Type** | Penetration Testing & Vulnerability Assessment |
 | **Client Name** | Mediroza General Hospital |
 | **Scope** | Full black-box penetration test. Identify vulnerabilities, exploit them to demonstrate real impact, and document all findings in a professional report |
-| **Rules** | Testing limited to the target domain (https://medizorahospital.com only. No social engineering. No denial of service. No testing outside agreed scope.|
+| **Rules** | Testing limited to the target domain (https://medizorahospital.com) only. No social engineering. No denial of service. No testing outside agreed scope.|
 |**Authorization** | Written authorization was provided by the client to conduct security testing on their web infrastructure.
 
 ---
+
+
