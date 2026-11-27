@@ -83,7 +83,28 @@ The activities documented in this report were conducted strictly on systems and 
 ---
 ###  Username enumeration
 
-Enumeration was performed to know if there is a pre-existing username and password on the patients login page.
+Enumeration was performed to know if there is a pre-existing username and password on the patients login page. The patient login page returned different error messages for an unknown username and an incorrect password. Several passwords were inputted initially, along the line, ```admin``` was also inputted and it generated a different error message from the previously inputted usernames signifying that admin already existed. 
+
+<img width="1920" height="1080" alt="Milestone1-3-homepage" src="https://github.com/user-attachments/assets/ac5029fe-9193-4a7b-9316-df021723f727" />
+
+<img width="1920" height="1080" alt="milestone1-4-my lab report" src="https://github.com/user-attachments/assets/18e51550-ded9-49a0-b889-e027af210e94" />
+
+### Reconnaissance 
+
+Reconnaissance was performed against the https://medirozahospital.com domain using a Kali Linux tool: ```curl https://medirozahospital.com```.
+
+HTTP headers leak the web server, caching stack and hidden endpoints. Attackers read headers to fingerprint the stack and find entry points 
+without even loading the full page.
+
+<img width="1920" height="1020" alt="Screenshot1 2026-11-27 210457" src="https://github.com/user-attachments/assets/e4104cba-24b4-42ac-ad9b-b21def5bacb4" />
+
+<img width="1920" height="1022" alt="Screenshot2 2026-11-27 210625" src="https://github.com/user-attachments/assets/e87024e7-4ed1-4e4b-b727-8d05fb6a5805" />
+
+**Further reconnaissance identified ```/old``` in ```robots.txt``` using ```curl https://medirozahospital.com/robots.txt```
+
+<img width="1920" height="1080" alt="Milestone1-2-curl" src="https://github.com/user-attachments/assets/29b847fc-f5e4-4da9-8edb-70aca4b38390" />
+
+---
 
 
 
