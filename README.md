@@ -35,7 +35,7 @@ Week 4 Project | CYBERSECURITY |  NETWORKWALKS
 | **Pentester** | **Ukwueze Uchenna Collins** |
 | **Program/Batch** | Networkwalks-B084 |
 | **Date** | 27<sup>th</sup> November, 2026 |
-| **Project Type** | Penetration Testing & Vulnerability Assessment |
+| **Project Type** | Black-box Pentest |
 | **Client Name** | Mediroza General Hospital |
 | **Scope** | Full black-box penetration test. Identify vulnerabilities, exploit them to demonstrate real impact, and document all findings in a professional report |
 | **Rules** | Testing limited to the target domain (https://medizorahospital.com) only. No social engineering. No denial of service. No testing outside agreed scope.|
@@ -55,6 +55,26 @@ This is a detailed penetration testing report of Medizora Hosptital web infrastr
 **Milestone 3 (M3️⃣):** Involves Finding critical data exposure on the client server.
 
 **Milestone 4 (M4️⃣):** A detailed Penetration Testing Report was written.
+
+# 🎯 1. Liability Disclaimer
+
+The activities documented in this report were conducted strictly on systems and devices for which prior written authorization was obtained, or on personally owned hardware. The contents of this document are intended strictly for educational and research purposes. The instructor, author, and Networkwalks assume no liability for the misuse or misapplication of this knowledge; all subsequent actions taken by the reader are their sole responsibility. Unauthorized system access constitutes a criminal offense in most jurisdictions, regardless of whether data or systems are damaged, and can result in severe legal penalties, significant fines, career impact (employment termination), and a permanent criminal record.
+
+---
+
+| Tools Used | Purpose |
+| --- | --- |
+| cURL | Sending HTTP requests and reviewing web-server responses |
+| Browser Developer Tools | Inspecting page source and login-form behavior |
+| Networkwalks Hash Calculator | Extracting PDF password hashes |
+| Networkwalks Password Cracker | Testing PDF password hashes against wordlists |
+| QPDF | Decrypting password-protected PDFs after password recovery |
+| ExifTool | Reading hidden metadata from PDFs |
+| Wget | Downloading files from the web server in the controlled test |
+| ChatGPT | Converting raw SQL data into readable tables during analysis |
+
+---
+
 
 
 
