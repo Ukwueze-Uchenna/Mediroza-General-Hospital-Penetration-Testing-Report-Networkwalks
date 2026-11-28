@@ -185,7 +185,7 @@ A wordlist called ```JTR``` containing more passwords was downloaded and uploade
 
 Report is attached below
 
-[MEDIZORA GENERAL HOSPITAL.pdf](https://github.com/user-attachments/files/35533471/MEDIZORA.GENERAL.HOSPITAL.pdf)
+[MEDIROZA GENERAL HOSPITAL.pdf](https://github.com/user-attachments/files/35543249/MEDIROZA.GENERAL.HOSPITAL.pdf)
 
 ---
 ---
